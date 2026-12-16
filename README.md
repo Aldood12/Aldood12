@@ -34,7 +34,7 @@ Web       ::  www.grunagency.com
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,aws,gcp,linux,ubuntu,git,docker,vercel,cloudflare,supabase,npm,md,pr,linkedin,instagram,vscode&perline=8&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=py,aws,gcp,linux,ubuntu,git,docker,vercel,cloudflare,supabase,npm,md,pr,linkedin,instagram,aiscript&perline=8&theme=dark" alt="Tech Stack" />
   </a>
 </p>
 
