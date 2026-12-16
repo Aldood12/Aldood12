@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=%24+whoami+%E2%86%92+Aldo+Oma%C3%B1a+%C2%B7+CEO+%40+Gr%C3%BCn;%24+status+%E2%86%92+Building+AI+Agents+%26+B2B+Software;%24+passion+%E2%86%92+Automation%2C+Cloud+%26+Clean+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=660&lines=%24+whoami+%E2%86%92+Aldo+Oma%C3%B1a+%C2%B7+SRE+%26+AI+Architect+%40+Gr%C3%BCn;%24+status+%E2%86%92+AI+Agents%2C+Consulting+%26+Operations;%24+passion+%E2%86%92+Automation%2C+Cloud+%26+Sistematizaci%C3%B3n" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,10 +18,10 @@
 ```bash
 aldo@grunagency
 ---------------
-OS        ::  Linux / Cloud Native
-Role      ::  CEO & AI Architect @ Grün
-Focus     ::  AI Agents, n8n & Full-Stack SaaS
-Stack     ::  Next.js · Astro · Python · Supabase
+OS        ::  Linux
+Role      ::  SRE & AI Architect @ Grün
+Focus     ::  AI Agents, Growth & Operations
+Stack     ::  Python · n8n · Supabase · Markdown
 Infra     ::  Oracle Cloud · Cloudflare · Docker
 Web       ::  www.grunagency.com
 ```
@@ -34,7 +34,7 @@ Web       ::  www.grunagency.com
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,nextjs,react,astro,nodejs,postgres,supabase,cloudflare,vercel,docker,linux,git,gcp,aws&perline=8&theme=dark" alt="Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=py,aws,gcp,linux,ubuntu,git,docker,vercel,cloudflare,supabase,npm,md,pr,linkedin,instagram,gmail&perline=8&theme=dark" alt="Tech Stack" />
   </a>
 </p>
 
